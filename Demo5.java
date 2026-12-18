@@ -1,9 +1,10 @@
 package src;
-public class Student {
+public class Student1 {
 	private String name;
 	private int age;
-	private String roll;
-	Student(int age,String name,String roll) {
+	private int roll;
+	
+	Student1(int age,String name,int roll) {
 		this.age=age;
 		this.name=name;
 		this.roll=roll;
@@ -18,17 +19,17 @@ public class Student {
  int getRoll() {
 	 return roll;
  }
-}
+ 
 public class Demo5{
 	public static void main(String[] args) {
-		Student s=new Student("hema",20,"24");
+		Student1 s=new Student1("hema",20);
 		String f=s.getName();
 		int a=s.getAge();
-		String b=s.getRoll();
+		int b=s.getRoll();
 		System.out.println(f);
 		System.out.println(a);
 		System.out.println(b);
-		
+	
 		}
 }
 
